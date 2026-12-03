@@ -1,12 +1,12 @@
 {
   "_note": "B-10 자체 업데이터 피드(tauri-plugin-updater). exe(NSIS) 채널 전용. 매 릴리스마다 version·signature·url·pub_date 를 새 빌드 값으로 교체 후 배포. signature = `pnpm tauri build` 가 생성한 `ClipShot_<ver>_x64-setup.exe.sig` 파일의 내용 전체. (이 _note 필드는 Tauri 가 무시함.)",
-  "version": "1.9.0",
-  "notes": "모니터마다 배율이 다르거나 위·아래로 놓았을 때 캡처가 어긋나던 문제를 고쳤습니다. 보관함이 정한 용량을 넘으면 오래된 캡처를 휴지통으로 옮기는 자동 정리를 추가했습니다(설정 > 일반, 기본 꺼짐).",
-  "pub_date": "2026-11-17T14:49:36Z",
+  "version": "1.10.0",
+  "notes": "PC 잠금을 풀거나 꺼진 화면이 다시 켜진 직후 첫 캡처에서 영역이 제대로 잡히지 않던 문제를 고쳤습니다. 잠금 해제·화면 켜짐을 바로 알아차리고 캡처 화면을 미리 준비해 둡니다.",
+  "pub_date": "2026-12-03T12:05:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM25ZODQ1b0JYaDVnK2phVEZmZzFJdlUvcGUxTWh4MmhqQmhNT2h6TjNCN3huNk92ZzRsZm9Gbm1vaXNTZ3VnNkF0U1ZJSTFLNGFMZ2hab3RrWm05QXBXTVoydmtFTVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTI2OTE5CWZpbGU6Q2xpcFNob3RfMS45LjBfeDY0LXNldHVwLmV4ZQo5UTZPTmd1UllZTFVad28yc0djdEl2SThJMWxXMXNTYkdpWWRWVlgyc3JLK0ozbE9FWHFUajhlZTEwZnBNRkIrUi9ESkIyVGZWeUNOSTJwWkExaHFBdz09Cg==",
-      "url": "https://clipshot-website.pages.dev/downloads/ClipShot_1.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM25ZODQ1b0JYaDR6angwT2RCVlRLc3lrdXIwMEFXWllQV0o2ZVZ0aEVGejJLV05RaXhVSGFvSVBueG9SNXJNMjBIY1RGWDh1ZlVBSmJFVnVSeUhTUXJYTWZnYXpTdnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk5MTg1CWZpbGU6Q2xpcFNob3RfMS4xMC4wX3g2NC1zZXR1cC5leGUKelN2SWNQbHdPcU1qcVpxNXhuSUJ4VkJtRGFVenZzUHkyQ3oySHdzVWxiZFFNNTQxUmVBSXdwc2FEY1cwNEh6aVhmT0dBRzFoMlRlVno2dmFqYm5LQ2c9PQo=",
+      "url": "https://clipshot-website.pages.dev/downloads/ClipShot_1.10.0_x64-setup.exe"
     }
   }
 }
