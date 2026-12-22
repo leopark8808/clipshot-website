@@ -48,7 +48,7 @@ sitemap.xml · robots.txt · _headers
 
 ## 개인정보 처리방침 · 피드백 엔드포인트
 
-- **개인정보 처리방침**(`privacy.html`·`en/privacy.html`): 자체 호스팅. 핵심 = 캡처·녹화·보관함은 모두 로컬 저장, 계정/추적/자동 전송 없음, 진단 정보는 사용자가 직접 전송에 동의한 경우에만 전송. 메인/푸터에서 `/privacy` 로 링크(과거 Notion 외부 링크에서 전환).
+- **개인정보 처리방침**(`privacy.html`·`en/privacy.html`): 자체 호스팅. 핵심 = 캡처·녹화·보관함은 모두 로컬 저장, 계정/개인 추적 없음, 익명 사용 통계(Mixpanel) 수집, 진단 정보는 사용자가 직접 전송에 동의한 경우에만 전송. 메인/푸터에서 `/privacy` 로 링크(과거 Notion 외부 링크에서 전환).
 - **피드백 엔드포인트**(`functions/api/feedback.ts`): 앱의 "피드백 보내기"/크래시 보고가 POST 하는 곳. 받은 진단 제출물(버전·OS·언어·의견·마스킹된 로그)은 Cloudflare **Workers KV** 에 저장하며 `expirationTtl` 로 **90일 후 자동 삭제**한다. 크기·종류 검증(fail-closed) 적용. 방침의 보관 관련 문구는 이 동작과 일치해야 한다.
 
 > Cloudflare Pages 는 `.html` 을 clean URL(`/privacy`)로 308 리다이렉트한다(정상). curl 검증 시 `-L` 로 리다이렉트를 따라가야 본문이 보인다.
