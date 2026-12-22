@@ -16,7 +16,7 @@ en/privacy.html        # 영어 개인정보 처리방침
 styles.css             # 공용 스타일 (.doc = 문서 페이지 레이아웃 포함)
 assets/                # 로고·워드마크·favicon·OG 이미지
 downloads/             # 미서명 .exe 설치본 (보조 배포 채널)
-updater/               # exe 채널 자동 업데이트용 latest.json·서명(.sig)
+updater/               # exe 채널 자동 업데이트용 latest.json·서명(.sig), min-version.json(이보다 낮은 앱은 사용 차단 — 올리기 전 앱 저장소 docs/guides/required_update.md 필독)
 functions/api/feedback.ts   # 인앱 피드백/진단 로그 수신 엔드포인트 (Workers KV 저장)
 version.json           # ← 버전 단일 소스 (아래)
 sitemap.xml · robots.txt · _headers
